@@ -60,3 +60,9 @@ tests/v1/core/test_kv_cache_planning.py,21983,小,补丁直接访问 hf_config.m
 tests/parser/mistral/test_tool_calls.py,21610,,,,[Bug][Upstream]: Mistral tool call parser grammar factory case failed: tests/parser/mistral/test_tool_calls.py
 tests/parser/mistral/test_reasoning.py,21616,,,,[Bug][Upstream]: Mistral reasoning parser case failed: tests/parser/mistral/test_reasoning.py
 tests/tokenizers_/test_mistral.py,21617,,,,[Bug][Upstream]: Mistral tokenizer request validation case failed: tests/tokenizers_/test_mistral.py
+tests/transformers_utils/test_processor.py,20992,,,,[Bug][Upstream]: processor local snapshot case failed: tests/transformers_utils/test_processor.py
+tests/model_executor/test_eagle_quantization.py,11658,,,,[Bug][Upstream]: TypeError: argument of type 'Mock' is not iterable
+tests/models/multimodal/generation/test_moss_audio.py,12623,,,,"[Bug][Upstream]: RuntimeError: npu_fusion_attention_v3_symint:../third_party/op-plugin/op_plugin/ops/opapi/FlashAttentionKernelNpuOpApi.cpp:2073 NPU function error: call aclnnFlashAttentionScore failed, error code is 161001"
+tests/config/test_bailing_mtp_config.py,12626,,,,[Bug][Upstream]: AssertionError: assert 'bailing_hybrid' == 'bailing_hybrid_mtp'
+tests/v1/kv_connector/unit/test_mooncake_store_worker.py,13258,,,,[Bug][Upstream]: assert False   E        +  where False = any(<generator object test_recv_thread_logs_tier_summary_when_enabled.<locals>.<genexpr> at 0xfffb937cb2a0>)
+tests/parser/test_streaming.py,13260,,,,"[Bug][Upstream]: assert '[{""name"": ""g...: ""Dallas""}}]' == ''"
