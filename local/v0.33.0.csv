@@ -95,7 +95,7 @@ tests/models/test_cohere2_moe_parallel_block.py,passed,,,,v0.33.0,
 tests/models/test_deepseek_v41_amd_replay_forward.py,skipped,要求 CUDA 或融合 KV insert 算子,要求 CUDA 或融合 KV insert 算子,无法执行-后端,v0.33.0,
 tests/models/test_deepseek_v41_pcp.py,passed,,,,v0.33.0,
 tests/models/test_deepseek_v41_pipeline.py,skipped,要求 CUDA,要求 CUDA,无法执行-后端,v0.33.0,
-tests/models/test_deepseek_v4_vl_stream_weights.py,skipped,要求 CUDA 或 ROCm 实现,要求 CUDA 或 ROCm 实现,无法执行-后端,v0.33.0,
+tests/models/test_deepseek_v4_vl_stream_weights.py,skipped,要求 CUDA 或 ROCm 实现,要求 CUDA 或 ROCm 实现,已删除,v0.33.0,是
 tests/models/test_dory.py,passed,,,,v0.33.0,
 tests/models/test_dsv4_mono_decode.py,unknown,"raise AssertionError(""Torch not compiled with CUDA enabled"")",昇腾镜像 torch 无 CUDA，用例初始化 CUDA/ROCm 时报错,无法执行-后端,v0.33.0,
 tests/models/test_dsv4_mono_layers.py,skipped,mono kernel 面向 CDNA4，且缺少 flydsl,mono kernel 面向 CDNA4，且缺少 flydsl,无法执行-后端,v0.33.0,
