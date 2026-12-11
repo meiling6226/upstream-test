@@ -1,4 +1,4 @@
-﻿test_path,status,关键片段,分析,原因分类,版本,是否已删除
+test_path,status,关键片段,分析,原因分类,版本,是否已删除
 tests/benchmarks/test_latency_cli.py,failed,"1 failed, 5 warnings in 28.16s | httpx2.HTTPStatusError: Client error '403 Forbidden' for url 'https://hf-mirror.com/meta-llama/Llama-3.2-1B-Instruct/resolve/9213176726f574b556790deb65791e0c5aa438b6/config.json'",模型 meta-llama/Llama-3.2-1B-Instruct 在 hf-mirror 返回 403 Forbidden（gated 仓库或账号无授权）。[vllm 上游]，非缺陷,无法执行-权限,,
 tests/benchmarks/test_serve_cli.py,failed,"7 warnings, 3 errors in 18.98s | OSError: You are trying to access a gated repo.",所需模型为 gated 仓库，当前账号未获授权（403），无法下载。[vllm 上游]，非缺陷,无法执行-权限,,
 tests/benchmarks/test_throughput_cli.py,failed,"1 failed, 18 passed, 12 warnings in 54.63s | httpx2.HTTPStatusError: Client error '403 Forbidden' for url 'https://hf-mirror.com/meta-llama/Llama-3.2-1B-Instruct/resolve/9213176726f574b556790deb65791e0c5aa438b6/config.json'",模型 meta-llama/Llama-3.2-1B-Instruct 在 hf-mirror 返回 403 Forbidden（gated 仓库或账号无授权）。[vllm 上游]，非缺陷,无法执行-权限,,
@@ -1343,7 +1343,7 @@ tests/v1/spec_decode/test_dynamic_sd.py,passed,,,,,
 tests/v1/spec_decode/test_dynamic_sd_cug.py,passed,,,,,
 tests/v1/spec_decode/test_eagle_draft_attn_metadata.py,passed,,,,,
 tests/v1/spec_decode/test_extract_hidden_states.py,passed,,,,,
-tests/v1/spec_decode/test_mtp.py,failed,TypeError: RoutedExperts.__init__() got an unexpected keyword argument 'n_shared_experts'；KeyError: 'rotary_emb',"[#24078] GLM MTP init fails with RoutedExperts n_shared_experts TypeError and MLA rotary_emb KeyError case failed: tests/v1/spec_decode/test_mtp.py。2 failed, 8 passed。[vllm-ascend]，缺陷。",,,
+tests/v1/spec_decode/test_mtp.py,failed,TypeError: RoutedExperts.__init__() got an unexpected keyword argument 'n_shared_experts'；KeyError: 'rotary_emb',"[#24078] GLM MTP init fails with RoutedExperts n_shared_experts TypeError and MLA rotary_emb KeyError case failed: tests/v1/spec_decode/test_mtp.py。2 failed, 8 passed。[vllm-ascend]，缺陷。",与上游实现不对齐,,
 tests/v1/spec_decode/test_mtp_structured_output.py,passed,,,,,
 tests/v1/spec_decode/test_request_acceptance.py,passed,,,,,
 tests/v1/spec_decode/test_synthetic_rejection_sampler_utils.py,passed,,,,,
