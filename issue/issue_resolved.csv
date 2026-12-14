@@ -4,7 +4,7 @@ tests/entrypoints/anthropic/test_messages.py,14870,,,,[Bug][Upstream]: TypeError
 tests/entrypoints/openai/chat_completion/test_enable_force_include_usage.py,8498,,,,"[Bug][upstream]: Assertion failed, When enabling VLLM_COMPILE aclgraph, please make sure compilation_config.mode == CompilationMode.VLLM_COMPILE and compilation_config.cudagraph_mode == CUDAGraphMode.VLLM_COMPILE"
 tests/lora/test_whisper.py,8498,,,,"[Bug][upstream]: Assertion failed, When enabling VLLM_COMPILE aclgraph, please make sure compilation_config.mode == CompilationMode.VLLM_COMPILE and compilation_config.cudagraph_mode == CUDAGraphMode.VLLM_COMPILE"
 tests/models/multimodal/generation/test_whisper.py,8498,,,,"[Bug][upstream]: Assertion failed, When enabling VLLM_COMPILE aclgraph, please make sure compilation_config.mode == CompilationMode.VLLM_COMPILE and compilation_config.cudagraph_mode == CUDAGraphMode.VLLM_COMPILE"
-,8335,,,,[Bug][upstream]: TypeError: 'function' object is not subscriptable
+tests/entrypoints/llm/test_mm_embeds_only.py,8335,,,,[Bug][upstream]: TypeError: 'function' object is not subscriptable
 tests/models/multimodal/pooling/test_siglip.py,9657,,,,"[Bug][Upstream]: RuntimeError: The Inner error is reported as above. The process exits for this inner error, and the current working operator name is SelfAttentionOperation."
 tests/models/multimodal/generation/test_keye.py,8529,,,,[Bug]: torch._dynamo.exc.Unsupported: Observed exception
 tests/models/multimodal/pooling/test_phi3v.py,8523,,,,"[Bug]: NPU function error: call aclnnFusedInferAttentionScoreV3 failed, error code is 561002"
