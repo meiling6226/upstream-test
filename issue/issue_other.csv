@@ -1,4 +1,4 @@
-test_path,issue,影响程度,影响,notes,title
+﻿test_path,issue,影响程度,影响,notes,title
 tests/lora/test_deepseekv2_tp.py,9756,,,已修复待CI确认,[Bug][Upstream]: ValueError: AscendUnquantizedFusedMoEMethod uses the new modular kernel initialization logic. This function should not be called
 tests/lora/test_qwen3moe_tp.py,9756,,,已修复待CI确认,[Bug][Upstream]: ValueError: AscendUnquantizedFusedMoEMethod uses the new modular kernel initialization logic. This function should not be called
 tests/lora/test_qwen3_with_multi_loras.py,11633,,,社区回复非问题,[Bug][Upstream]: AssertionError: assert 'GitHub is a ...rce software.' == 'GitHub is an...tomate tasks.
